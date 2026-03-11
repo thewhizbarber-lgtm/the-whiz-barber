@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Whiz Barber</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #05070c;
+      color: white;
+    }
+
+    .wrap {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .logo {
+      width: 220px;
+      margin-bottom: 20px;
+    }
+
+    .tagline {
+      letter-spacing: 6px;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .coupon {
+      border: 2px solid #1877ff;
+      border-radius: 25px;
+      padding: 30px;
+    }
+
+    .coupon small {
+      letter-spacing: 6px;
+    }
+
+    .discount {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .discount span {
+      font-size: 70px;
+      font-weight: 800;
+      color: #1877ff;
+    }
+
+    .discount b {
+      font-size: 160px;
+      color: #1877ff;
+      line-height: 1;
+    }
+
+    .desc {
+      font-size: 30px;
+      letter-spacing: 6px;
+    }
+
+    .plan {
+      margin-top: 10px;
+      letter-spacing: 4px;
+    }
+
+    .hero-video {
+      height: 600px;
+      border-radius: 25px;
+      overflow: hidden;
+      background: #111;
+    }
+
+    .hero-video video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .quick {
+      margin-top: 25px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      border-radius: 25px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .quick a {
+      padding: 25px;
+      text-align: center;
+      text-decoration: none;
+      color: white;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .quick a:last-child {
+      border-right: none;
+    }
+
+    .section {
+      margin-top: 50px;
+    }
+
+    .section h2 {
+      text-align: center;
+      letter-spacing: 8px;
+      margin-bottom: 25px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 20px;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .services {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 15px;
+    }
+
+    .service {
+      background: #0b0f19;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    .reserve {
+      margin-top: 50px;
+      border: 2px solid #1877ff;
+      border-radius: 30px;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .reserve h3 {
+      letter-spacing: 4px;
+    }
+
+    .reserve b {
+      display: block;
+      font-size: 70px;
+      margin: 10px 0;
+    }
+
+    .whatsapp {
+      margin-top: 20px;
+      display: inline-block;
+      background: #25D366;
+      padding: 18px 40px;
+      border-radius: 40px;
+      font-weight: 700;
+      text-decoration: none;
+      color: white;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 13px;
+      color: #999;
+      padding-bottom: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-video {
+        height: 400px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .services {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .discount span {
+        font-size: 42px;
+      }
+
+      .discount b {
+        font-size: 100px;
+      }
+
+      .desc {
+        font-size: 22px;
+      }
+
+      .quick {
+        grid-template-columns: 1fr;
+      }
+
+      .quick a {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .quick a:last-child {
+        border-bottom: none;
+      }
+
+      .services {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .reserve b {
+        font-size: 48px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="wrap">
+
+    <div class="hero">
+
+      <div>
+        <img src="logo-whiz.png" class="logo" alt="Logo The Whiz Barber">
+
+        <div class="tagline">
+          ESTILO • QUALIDADE • CONFORTO
+        </div>
+
+        <div class="coupon">
+          <small>VOCÊ GANHOU</small>
+
+          <div class="discount">
+            <span>R$</span>
+            <b>20</b>
+          </div>
+
+          <div class="desc">
+            DE DESCONTO
+          </div>
+
+          <div class="plan">
+            NO PLANO MENSAL
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-video">
+        <video autoplay muted loop playsinline>
+          <source src="barber.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo.
+        </video>
+      </div>
+
+    </div>
+
+    <div class="quick">
+      <a href="Https://wa.me/5581995899359?text=Olá%20vim%20pelo%20cupom%20do%20site%20e%20quero%20saber%20sobre%20o%20plano%20mensal" target="_blank">
+        CONTATO
+      </a>
+
+      <a href="https://maps.app.goo.gl/3g43iAccCTefJr8r5?g_st=ic" target="_blank">
+        LOCALIZAÇÃO
+      </a>
+
+      <a href="https://www.instagram.com/thewhizbarber/" target="_blank">
+        INSTAGRAM
+      </a>
+    </div>
+
+    <div class="section">
+      <h2>CONHEÇA O SALÃO</h2>
+
+      <div class="gallery">
+        <img src="foto-balcao.jpeg" alt="Foto do balcão">
+        <img src="foto-salao.jpeg" alt="Foto do salão">
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>NOSSOS SERVIÇOS</h2>
+
+      <div class="services">
+        <div class="service">CORTE</div>
+        <div class="service">BARBA</div>
+        <div class="service">DEGRADÊ</div>
+        <div class="service">FINALIZAÇÃO</div>
+      </div>
+    </div>
+
+    <div class="reserve">
+      <h3>ADQUIRA JÁ SEU DESCONTO DE</h3>
+      <b>R$ 20</b>
+      <div>RESERVANDO O PLANO MENSAL</div>
+
+      <a class="whatsapp"
+        href="Https://wa.me/5581995899359?text=Olá%20quero%20reservar%20meu%20plano%20mensal%20com%20R$20%20de%20desconto"
+        target="_blank">
+        FAZER MINHA RESERVA
+      </a>
+    </div>
+
+    <footer>
+      Promoção válida conforme disponibilidade da The Whiz Barber
+    </footer>
+
+  </div>
+
+</body>
+</html>
